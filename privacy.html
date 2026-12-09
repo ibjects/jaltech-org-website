@@ -6,7 +6,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="JALTech Privacy Policy describing how personal data is collected, used, disclosed, secured, retained, transferred, and protected in accordance with applicable privacy laws, including the Saudi Personal Data Protection Law (PDPL).">
   <meta name="robots" content="index, follow">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Privacy Policy | JALTech</title>
+  <link rel="canonical" href="https://jaltech.org/privacy.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Privacy Policy | JALTech">
+  <meta property="og:url" content="https://jaltech.org/privacy.html">
+  <meta property="og:site_name" content="JALTech">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
 
   <!-- ======= Google Font ======= -->
@@ -570,7 +577,7 @@
           <h1>Privacy Policy</h1>
           <p class="lead">This Policy explains how JALTech collects, uses, discloses, stores, transfers, secures, and destroys personal data, and how individuals may exercise their privacy rights.</p>
           <div class="legal-meta">
-            <span><i class="bi bi-calendar3"></i> Last updated: 27 July 2026</span>
+            <span><i class="bi bi-calendar3"></i> Last updated: 9 December 2026</span>
             <span><i class="bi bi-geo-alt"></i> Saudi PDPL aligned</span>
             <span><i class="bi bi-lock"></i> Privacy and data protection</span>
           </div>
@@ -608,7 +615,7 @@
                 <div class="legal-intro" id="introduction">
                   <p><strong>JALTech respects and protects the privacy of website visitors, users, customers, client personnel, campaign participants, and other individuals whose personal data we process.</strong></p>
                   <p>This Privacy Policy is intended to satisfy transparency requirements under applicable privacy and data-protection laws, including the Kingdom of Saudi Arabia Personal Data Protection Law issued by Royal Decree No. M/19, as amended by Royal Decree No. M/148, its Implementing Regulations, and the Regulation on Personal Data Transfer Outside the Kingdom (collectively, the “PDPL”).</p>
-                  <p>This Policy applies to personal data collected through <a href="https://jaltech.org/">jaltech.org</a>, JALTech applications and services, business communications, client projects, promotional platforms, and other authorised channels that link to or refer to this Policy.</p>
+                  <p>This Policy applies to personal data collected through <a href="https://jaltech.org/">jaltech.org</a>, JALTech applications and services, business communications, client projects, promotional platforms (including campaigns hosted at <a href="https://campaigns.jaltech.org/">campaigns.jaltech.org</a>), and other authorised channels that link to or refer to this Policy.</p>
                 </div>
 
                 <section class="legal-section" id="roles">
@@ -807,10 +814,11 @@
                   <div class="legal-contact">
                     <div>
                       <strong class="d-block mb-1">JALTech Privacy Team</strong>
-                      <p>Website: <a href="https://jaltech.org/#contact">jaltech.org/#contact</a><br>
+                      <p>Email: <a href="mailto:talha@jaltech.org?subject=Privacy%20request">talha@jaltech.org</a><br>
+                      Website: <a href="https://jaltech.org/#contact">jaltech.org/#contact</a><br>
                       Address: No. 16, Plaza Sentul 10, Jalan Sinar Sentul, Kuala Lumpur 51100, Malaysia</p>
                     </div>
-                    <a class="btn" href="https://jaltech.org/#contact">
+                    <a class="btn" href="mailto:talha@jaltech.org?subject=Privacy%20request">
                       Submit a Request <i class="bi bi-arrow-up-right ms-1"></i>
                     </a>
                   </div>
@@ -831,7 +839,7 @@
         <div class="container">
           <div class="row align-items-center g-3">
             <div class="col-lg-7 text-center text-lg-start">
-              &copy; <script>document.write(new Date().getFullYear());</script> JALTech | All rights reserved
+              &copy; <span id="year">2026</span> JALTech | All rights reserved
             </div>
             <div class="col-lg-5">
               <div class="legal-footer-links text-center text-lg-end">
@@ -856,6 +864,8 @@
 
   <script>
     document.addEventListener("DOMContentLoaded", function () {
+      document.getElementById("year").textContent = new Date().getFullYear();
+
       if (window.AOS) {
         AOS.init({ once: true, duration: 650, easing: "ease-out-cubic" });
       }

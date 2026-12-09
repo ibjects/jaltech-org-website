@@ -2,16 +2,14 @@
 <html lang="en">
 
 <head>
-    <meta name="color-scheme" content="light">
-    <!-- Deployment: canonical domain is https://jaltech.org/.
-         Serve this file as the public home page with HTTP 200.
-         Check /robots.txt and CDN/firewall rules allow Googlebot, Bingbot and
-         OAI-SearchBot. HTML metadata cannot override host-level crawler blocks.
-         Submit the canonical URL in Search Console after deployment.
-         Contact address follows the supplied backup.html: comm@ibjects.com.
-    -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- GitHub Pages cannot send security headers, so the policy is set here.
+         Inline scripts/styles are allowed because this page is self-contained. -->
+    <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta name="color-scheme" content="light">
     <title>JALTech | FMCG Software Solutions &amp; Brand Activations</title>
     <meta name="description"
         content="JALTech builds custom FMCG software, consumer campaigns, field sales apps and brand activations. Trusted by Almarai, Puteri and 4G Capital. Explore our services.">
@@ -2088,6 +2086,15 @@
             text-decoration: none;
         }
 
+        .footer-column address {
+            padding: .1875rem 0;
+            font-size: .875rem;
+            font-weight: 300;
+            font-style: normal;
+            line-height: 1.7;
+            color: var(--dark-text-01);
+        }
+
         .footer-column li a:hover {
             text-decoration: underline;
             text-decoration-color: var(--brand);
@@ -2701,7 +2708,7 @@
     <meta property="og:locale" content="en_US">
     <link rel="canonical" href="https://jaltech.org/">
     <script
-        type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://jaltech.org/#organization", "name": "JALTech", "url": "https://jaltech.org/", "description": "JALTech builds custom FMCG software, consumer campaigns, field sales apps and brand activations. Trusted by Almarai, Puteri and 4G Capital. Explore our services.", "email": "comm@ibjects.com", "knowsAbout": ["FMCG software", "Consumer promotions", "Field sales software", "Brand activations", "Custom software development", "Internal Android sales apps", "Inventory integration", "Custom internal software", "Management-in-training applications"]}, {"@type": "WebSite", "@id": "https://jaltech.org/#website", "url": "https://jaltech.org/", "name": "JALTech", "publisher": {"@id": "https://jaltech.org/#organization"}}, {"@type": "WebPage", "@id": "https://jaltech.org/#webpage", "url": "https://jaltech.org/", "name": "JALTech | FMCG Software Solutions & Brand Activations", "description": "JALTech builds custom FMCG software, consumer campaigns, field sales apps and brand activations. Trusted by Almarai, Puteri and 4G Capital. Explore our services.", "inLanguage": "en", "isPartOf": {"@id": "https://jaltech.org/#website"}, "about": {"@id": "https://jaltech.org/#organization"}}, {"@type": "FAQPage", "@id": "https://jaltech.org/#faq", "mainEntity": [{"@type": "Question", "name": "What does JALTech do?", "acceptedAnswer": {"@type": "Answer", "text": "JALTech is a software house specializing in fast-moving consumer goods (FMCG). We build custom internal software, Android sales apps connected to inventory, distributor portals and consumer campaign platforms. Scan-and-win and management-in-training (MIT) apps are examples of what we build. We also deliver mall stalls and interactive brand activations."}}, {"@type": "Question", "name": "Can you build internal Android apps connected to inventory?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We have built custom Android apps for internal sales teams connected to inventory. We can tailor the app to your team’s sales workflows and integrate it with the systems your business uses."}}, {"@type": "Question", "name": "Can you manage both the software and a mall activation?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We can bring together campaign planning, the physical brand experience and its digital tools, including registration, QR journeys, games and reporting. The scope is agreed around your campaign and venue."}}, {"@type": "Question", "name": "Do you only work with FMCG companies?", "acceptedAnswer": {"@type": "Answer", "text": "FMCG is our specialty. We also provide mobile and web development, MVP development, DevOps and cloud solutions, game development, and UI/UX design for businesses in other industries."}}, {"@type": "Question", "name": "Can you work with our existing software?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We review your current systems and available APIs, then plan the integrations, data flows and access controls needed for the project."}}, {"@type": "Question", "name": "How much will our project cost, and how long will it take?", "acceptedAnswer": {"@type": "Answer", "text": "Cost and timing depend on the scope, integrations and launch requirements. Share your goal and target date so we can propose a delivery plan and estimate."}}, {"@type": "Question", "name": "Do you provide support after launch?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We offer ongoing maintenance, cloud support and product improvements. Support scope and response expectations are agreed as part of your engagement."}}]}, {"@type": "Service", "@id": "https://jaltech.org/#consumer-promotions", "name": "Consumer Promotions", "description": "Scan-and-win, loyalty and other campaign platforms. Entry validation, prize rules and campaign reporting.", "provider": {"@id": "https://jaltech.org/#organization"}, "url": "https://jaltech.org/#consumer-promotions"}, {"@type": "Service", "@id": "https://jaltech.org/#field-sales", "name": "Internal Sales & Inventory Apps", "description": "Custom Android apps for your sales team. Connect inventory, orders and outlet workflows.", "provider": {"@id": "https://jaltech.org/#organization"}, "url": "https://jaltech.org/#field-sales"}, {"@type": "Service", "@id": "https://jaltech.org/#enterprise-software", "name": "Custom Internal Solutions", "description": "Software tailored to HR, finance and operations. Inventory workflows, approvals, MIT apps and reporting.", "provider": {"@id": "https://jaltech.org/#organization"}, "url": "https://jaltech.org/#enterprise-software"}, {"@type": "Service", "@id": "https://jaltech.org/#brand-activations", "name": "Brand Activations", "description": "Mall stalls, pop-ups and consumer experiences. Campaign planning, on-site execution and digital interaction.", "provider": {"@id": "https://jaltech.org/#organization"}, "url": "https://jaltech.org/#brand-activations"}, {"@type": "Service", "@id": "https://jaltech.org/#mobile-apps", "name": "Mobile App Development", "description": "iOS, Android and cross-platform applications. Practical tools for customers, field teams and employees.", "provider": {"@id": "https://jaltech.org/#organization"}, "url": "https://jaltech.org/#mobile-apps"}, {"@type": "Service", "@id": "https://jaltech.org/#web-development", "name": "Web Development", "description": "Business websites, portals and web applications. Responsive experiences built around your workflows.", "provider": {"@id": "https://jaltech.org/#organization"}, "url": "https://jaltech.org/#web-development"}, {"@type": "Service", "@id": "https://jaltech.org/#mvp-development", "name": "Concept to Product (MVP)", "description": "Turn an idea into a focused first product. Validate the essentials before expanding the platform.", "provider": {"@id": "https://jaltech.org/#organization"}, "url": "https://jaltech.org/#mvp-development"}, {"@type": "Service", "@id": "https://jaltech.org/#devops-cloud", "name": "DevOps & Cloud Solutions", "description": "Cloud infrastructure and automated deployments. Monitoring, maintenance and support as you grow.", "provider": {"@id": "https://jaltech.org/#organization"}, "url": "https://jaltech.org/#devops-cloud"}, {"@type": "Service", "@id": "https://jaltech.org/#game-development", "name": "Game Development", "description": "Games for mobile, desktop and brand campaigns. Interactive experiences for engagement and training.", "provider": {"@id": "https://jaltech.org/#organization"}, "url": "https://jaltech.org/#game-development"}, {"@type": "Service", "@id": "https://jaltech.org/#product-design", "name": "UI/UX & Product Design", "description": "User research, prototypes and interface design. Clear, usable experiences for the people who matter.", "provider": {"@id": "https://jaltech.org/#organization"}, "url": "https://jaltech.org/#product-design"}]}</script>
+        type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://jaltech.org/#organization", "name": "JALTech", "url": "https://jaltech.org/", "description": "JALTech builds custom FMCG software, consumer campaigns, field sales apps and brand activations. Trusted by Almarai, Puteri and 4G Capital. Explore our services.", "email": "talha@jaltech.org", "logo": "https://jaltech.org/favicon.svg", "address": {"@type": "PostalAddress", "streetAddress": "No. 16, Plaza Sentul 10, Jalan Sinar Sentul", "addressLocality": "Kuala Lumpur", "postalCode": "51100", "addressCountry": "MY"}, "contactPoint": {"@type": "ContactPoint", "contactType": "customer support", "email": "talha@jaltech.org", "availableLanguage": ["English", "Arabic"]}, "knowsAbout": ["FMCG software", "Consumer promotions", "Field sales software", "Brand activations", "Custom software development", "Internal Android sales apps", "Inventory integration", "Custom internal software", "Management-in-training applications"]}, {"@type": "WebSite", "@id": "https://jaltech.org/#website", "url": "https://jaltech.org/", "name": "JALTech", "publisher": {"@id": "https://jaltech.org/#organization"}}, {"@type": "WebPage", "@id": "https://jaltech.org/#webpage", "url": "https://jaltech.org/", "name": "JALTech | FMCG Software Solutions & Brand Activations", "description": "JALTech builds custom FMCG software, consumer campaigns, field sales apps and brand activations. Trusted by Almarai, Puteri and 4G Capital. Explore our services.", "inLanguage": "en", "isPartOf": {"@id": "https://jaltech.org/#website"}, "about": {"@id": "https://jaltech.org/#organization"}}, {"@type": "FAQPage", "@id": "https://jaltech.org/#faq", "mainEntity": [{"@type": "Question", "name": "What does JALTech do?", "acceptedAnswer": {"@type": "Answer", "text": "JALTech is a software house specializing in fast-moving consumer goods (FMCG). We build custom internal software, Android sales apps connected to inventory, distributor portals and consumer campaign platforms. Scan-and-win and management-in-training (MIT) apps are examples of what we build. We also deliver mall stalls and interactive brand activations."}}, {"@type": "Question", "name": "Can you build internal Android apps connected to inventory?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We have built custom Android apps for internal sales teams connected to inventory. We can tailor the app to your team’s sales workflows and integrate it with the systems your business uses."}}, {"@type": "Question", "name": "Can you manage both the software and a mall activation?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We can bring together campaign planning, the physical brand experience and its digital tools, including registration, QR journeys, games and reporting. The scope is agreed around your campaign and venue."}}, {"@type": "Question", "name": "Do you only work with FMCG companies?", "acceptedAnswer": {"@type": "Answer", "text": "FMCG is our specialty. We also provide mobile and web development, MVP development, DevOps and cloud solutions, game development, and UI/UX design for businesses in other industries."}}, {"@type": "Question", "name": "Can you work with our existing software?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We review your current systems and available APIs, then plan the integrations, data flows and access controls needed for the project."}}, {"@type": "Question", "name": "How much will our project cost, and how long will it take?", "acceptedAnswer": {"@type": "Answer", "text": "Cost and timing depend on the scope, integrations and launch requirements. Share your goal and target date so we can propose a delivery plan and estimate."}}, {"@type": "Question", "name": "Do you provide support after launch?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We offer ongoing maintenance, cloud support and product improvements. Support scope and response expectations are agreed as part of your engagement."}}, {"@type": "Question", "name": "How can I tell if a JALTech campaign is genuine?", "acceptedAnswer": {"@type": "Answer", "text": "Campaigns we run are hosted only on campaigns.jaltech.org, under paths such as campaigns.jaltech.org/oth-alm/. We never ask for payment card details or banking passwords to take part. If a link or message looks suspicious, do not enter your details and email talha@jaltech.org."}}]}, {"@type": "Service", "@id": "https://jaltech.org/#consumer-promotions", "name": "Consumer Promotions", "description": "Scan-and-win, loyalty and other campaign platforms. Entry validation, prize rules and campaign reporting.", "provider": {"@id": "https://jaltech.org/#organization"}, "url": "https://jaltech.org/#consumer-promotions"}, {"@type": "Service", "@id": "https://jaltech.org/#field-sales", "name": "Internal Sales & Inventory Apps", "description": "Custom Android apps for your sales team. Connect inventory, orders and outlet workflows.", "provider": {"@id": "https://jaltech.org/#organization"}, "url": "https://jaltech.org/#field-sales"}, {"@type": "Service", "@id": "https://jaltech.org/#enterprise-software", "name": "Custom Internal Solutions", "description": "Software tailored to HR, finance and operations. Inventory workflows, approvals, MIT apps and reporting.", "provider": {"@id": "https://jaltech.org/#organization"}, "url": "https://jaltech.org/#enterprise-software"}, {"@type": "Service", "@id": "https://jaltech.org/#brand-activations", "name": "Brand Activations", "description": "Mall stalls, pop-ups and consumer experiences. Campaign planning, on-site execution and digital interaction.", "provider": {"@id": "https://jaltech.org/#organization"}, "url": "https://jaltech.org/#brand-activations"}, {"@type": "Service", "@id": "https://jaltech.org/#mobile-apps", "name": "Mobile App Development", "description": "iOS, Android and cross-platform applications. Practical tools for customers, field teams and employees.", "provider": {"@id": "https://jaltech.org/#organization"}, "url": "https://jaltech.org/#mobile-apps"}, {"@type": "Service", "@id": "https://jaltech.org/#web-development", "name": "Web Development", "description": "Business websites, portals and web applications. Responsive experiences built around your workflows.", "provider": {"@id": "https://jaltech.org/#organization"}, "url": "https://jaltech.org/#web-development"}, {"@type": "Service", "@id": "https://jaltech.org/#mvp-development", "name": "Concept to Product (MVP)", "description": "Turn an idea into a focused first product. Validate the essentials before expanding the platform.", "provider": {"@id": "https://jaltech.org/#organization"}, "url": "https://jaltech.org/#mvp-development"}, {"@type": "Service", "@id": "https://jaltech.org/#devops-cloud", "name": "DevOps & Cloud Solutions", "description": "Cloud infrastructure and automated deployments. Monitoring, maintenance and support as you grow.", "provider": {"@id": "https://jaltech.org/#organization"}, "url": "https://jaltech.org/#devops-cloud"}, {"@type": "Service", "@id": "https://jaltech.org/#game-development", "name": "Game Development", "description": "Games for mobile, desktop and brand campaigns. Interactive experiences for engagement and training.", "provider": {"@id": "https://jaltech.org/#organization"}, "url": "https://jaltech.org/#game-development"}, {"@type": "Service", "@id": "https://jaltech.org/#product-design", "name": "UI/UX & Product Design", "description": "User research, prototypes and interface design. Clear, usable experiences for the people who matter.", "provider": {"@id": "https://jaltech.org/#organization"}, "url": "https://jaltech.org/#product-design"}]}</script>
     <noscript>
         <style>
             .cp-slide {
@@ -2744,7 +2751,7 @@
             <div class="nav-content">
                 <div class="nav-top-bar-inner"><span>FMCG software specialists. End-to-end delivery.</span>
                     <div><a class="nav-utility-link" href="#solutions">About JALTech</a>   <a class="nav-utility-link"
-                            href="mailto:comm@ibjects.com">comm@ibjects.com</a></div>
+                            href="mailto:talha@jaltech.org">talha@jaltech.org</a></div>
                 </div>
             </div>
         </nav>
@@ -2929,7 +2936,7 @@
                             <div class="pp-card-cta">
                                 <hr class="pp-divider">
                                 <a class="text-link -small -arrow"
-                                    href="mailto:comm@ibjects.com?subject=Consumer%20Promotions">Discuss this service
+                                    href="mailto:talha@jaltech.org?subject=Consumer%20Promotions">Discuss this service
                                     →</a>
                             </div>
                         </article>
@@ -2954,7 +2961,7 @@
                             <div class="pp-card-cta">
                                 <hr class="pp-divider">
                                 <a class="text-link -small -arrow"
-                                    href="mailto:comm@ibjects.com?subject=Internal%20Sales%20%26%20Inventory%20Apps">Discuss
+                                    href="mailto:talha@jaltech.org?subject=Internal%20Sales%20%26%20Inventory%20Apps">Discuss
                                     this service →</a>
                             </div>
                         </article>
@@ -2981,7 +2988,7 @@
                             <div class="pp-card-cta">
                                 <hr class="pp-divider">
                                 <a class="text-link -small -arrow"
-                                    href="mailto:comm@ibjects.com?subject=Custom%20Internal%20Solutions">Discuss this
+                                    href="mailto:talha@jaltech.org?subject=Custom%20Internal%20Solutions">Discuss this
                                     service →</a>
                             </div>
                         </article>
@@ -3006,7 +3013,7 @@
                             <div class="pp-card-cta">
                                 <hr class="pp-divider">
                                 <a class="text-link -small -arrow"
-                                    href="mailto:comm@ibjects.com?subject=Brand%20Activations">Discuss this service
+                                    href="mailto:talha@jaltech.org?subject=Brand%20Activations">Discuss this service
                                     →</a>
                             </div>
                         </article>
@@ -3033,7 +3040,7 @@
                             <div class="pp-card-cta">
                                 <hr class="pp-divider">
                                 <a class="text-link -small -arrow"
-                                    href="mailto:comm@ibjects.com?subject=Mobile%20App%20Development">Discuss this
+                                    href="mailto:talha@jaltech.org?subject=Mobile%20App%20Development">Discuss this
                                     service →</a>
                             </div>
                         </article>
@@ -3059,7 +3066,7 @@
                             <div class="pp-card-cta">
                                 <hr class="pp-divider">
                                 <a class="text-link -small -arrow"
-                                    href="mailto:comm@ibjects.com?subject=Web%20Development">Discuss this service →</a>
+                                    href="mailto:talha@jaltech.org?subject=Web%20Development">Discuss this service →</a>
                             </div>
                         </article>
 
@@ -3084,7 +3091,7 @@
                             <div class="pp-card-cta">
                                 <hr class="pp-divider">
                                 <a class="text-link -small -arrow"
-                                    href="mailto:comm@ibjects.com?subject=Concept%20to%20Product%20(MVP)">Discuss this
+                                    href="mailto:talha@jaltech.org?subject=Concept%20to%20Product%20(MVP)">Discuss this
                                     service →</a>
                             </div>
                         </article>
@@ -3109,7 +3116,7 @@
                             <div class="pp-card-cta">
                                 <hr class="pp-divider">
                                 <a class="text-link -small -arrow"
-                                    href="mailto:comm@ibjects.com?subject=DevOps%20%26%20Cloud%20Solutions">Discuss
+                                    href="mailto:talha@jaltech.org?subject=DevOps%20%26%20Cloud%20Solutions">Discuss
                                     this service →</a>
                             </div>
                         </article>
@@ -3135,7 +3142,7 @@
                             <div class="pp-card-cta">
                                 <hr class="pp-divider">
                                 <a class="text-link -small -arrow"
-                                    href="mailto:comm@ibjects.com?subject=Game%20Development">Discuss this service
+                                    href="mailto:talha@jaltech.org?subject=Game%20Development">Discuss this service
                                     →</a>
                             </div>
                         </article>
@@ -3162,7 +3169,7 @@
                             <div class="pp-card-cta">
                                 <hr class="pp-divider">
                                 <a class="text-link -small -arrow"
-                                    href="mailto:comm@ibjects.com?subject=UI/UX%20%26%20Product%20Design">Discuss this
+                                    href="mailto:talha@jaltech.org?subject=UI/UX%20%26%20Product%20Design">Discuss this
                                     service →</a>
                             </div>
                         </article>
@@ -3453,6 +3460,13 @@
                         <p>Yes. We offer ongoing maintenance, cloud support and product improvements. Support scope and
                             response expectations are agreed as part of your engagement.</p>
                     </details>
+                    <details>
+                        <summary>How can I tell if a JALTech campaign is genuine?</summary>
+                        <p>Campaigns we run are hosted only on <strong>campaigns.jaltech.org</strong>, under paths such
+                            as campaigns.jaltech.org/oth-alm/. We never ask for payment card details or banking
+                            passwords to take part. If a link or message looks suspicious, do not enter your details
+                            and email <a href="mailto:talha@jaltech.org">talha@jaltech.org</a>.</p>
+                    </details>
                 </div>
             </div>
         </section>
@@ -3461,8 +3475,8 @@
                 <h2 class="h1" id="final-cta-heading">What can we build for your business?</h2>
                 <p class="p-medium">Tell us what you want to achieve, what is holding you back and when you need to
                     launch. We’ll help define the next step.</p>
-                <div class="elevated-cta-ctas"><a class="btn -primary" href="mailto:comm@ibjects.com">Email
-                        comm@ibjects.com</a><a class="btn -secondary" href="#services">Explore services</a></div>
+                <div class="elevated-cta-ctas"><a class="btn -primary" href="mailto:talha@jaltech.org">Email
+                        talha@jaltech.org</a><a class="btn -secondary" href="#services">Explore services</a></div>
             </div>
         </section>
     </main>
@@ -3503,8 +3517,10 @@
                 <section class="footer-column">
                     <h2>Contact</h2>
                     <ul>
-                        <li><a class="" href="mailto:comm@ibjects.com">comm@ibjects.com</a></li>
+                        <li><a class="" href="mailto:talha@jaltech.org">talha@jaltech.org</a></li>
                         <li><a class="" href="#contact">Discuss a project</a></li>
+                        <li><a class="" href="https://campaigns.jaltech.org/">Official campaigns</a></li>
+                        <li><address>No. 16, Plaza Sentul 10, Jalan Sinar Sentul, Kuala Lumpur 51100, Malaysia</address></li>
                     </ul>
                 </section>
             </nav>

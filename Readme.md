@@ -1,2 +1,2 @@
-# jaltech-org-website
-JAL Tech Public Website
+# JALTech
+JALTech Public Website

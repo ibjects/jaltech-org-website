@@ -2,12 +2,13 @@
 
 > JALTech is a software house specializing in FMCG (fast-moving consumer goods). We build custom internal software, Android sales apps connected to inventory, distributor portals and consumer campaign platforms, and we deliver mall stalls and interactive brand activations.
 
-Clients include Almarai, Puteri and 4G Capital. Contact: comm@ibjects.com
+Clients include Almarai, Puteri and 4G Capital. Contact: talha@jaltech.org
 
 ## Pages
 
 - [Home](https://jaltech.org/): FMCG solutions, software services, brand activations, engagement models and FAQs
 - [Privacy Policy](https://jaltech.org/privacy.html): How JALTech collects, uses and protects personal data (Saudi PDPL aligned)
+- [Official Campaigns](https://campaigns.jaltech.org/): The only domain JALTech uses to host consumer campaigns, one path per campaign (for example /oth-alm/)
 
 ## Services
 
